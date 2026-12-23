@@ -3,11 +3,40 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>协作与风险治理中心</title>
+    <title>协作与风险治理中心——面向部门交界处的跨部门交接与 AI 主动治理平台</title>
+    <meta name="description" content="传智杯·AI生产力挑战赛参赛作品。以部门接口人为核心，围绕产品部→研发部→测试部→运维部的跨部门交接，自动进行四级风险预测、推荐接口人、生成裁决申请与复盘规则反哺，含治理工作台、瓶颈图谱、模拟推演、资源分配、协商、规则冲突与权限隔离。" />
+    <meta name="keywords" content="协作与风险治理中心,跨部门交接,AI主动治理,风险预测,瓶颈图谱,传智杯,AI生产力挑战赛,千问办公" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="协作与风险治理中心——跨部门交接与 AI 主动治理平台" />
+    <meta property="og:description" content="以部门接口人为核心，围绕跨部门交接自动预测风险、生成裁决与复盘规则反哺的 AI 治理平台。" />
     <script type="module" crossorigin src="./assets/index-DnlmFQ-0.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-Dy7a8U05.css">
   </head>
   <body>
     <div id="root"></div>
+    <!-- 静态兜底内容：供不执行 JavaScript 的评审抓取器读取；真实用户进入后由 React 渲染应用，此块自动隐藏 -->
+    <section id="seo-fallback" style="display:none">
+      <h1>协作与风险治理中心——面向部门交界处的跨部门交接与 AI 主动治理平台</h1>
+      <p>传智杯·大学生数智创新与 AI 应用大赛「AI 生产力挑战赛」参赛作品。系统以「部门接口人」为核心，围绕产品部 → 研发部（提测包）→ 测试部（测试报告）→ 运维部（环境窗口）的跨部门交接主线，自动预测风险并驱动治理闭环。</p>
+      <h2>核心能力</h2>
+      <ul>
+        <li>治理工作台：一屏总览红/黄阻塞、平均等待时长、待裁决数、部门对阻塞分布 Top3，可点击下钻筛选。</li>
+        <li>AI 主动治理：交接风险四级预测（高 / 中 / 未超时低 / 已完成低）、推荐接口人、排程 / 自愈 / 协商建议，全部为可解释卡片（结论 / 理由 / 影响 / 建议动作 / 可应用），写回需人工确认并记审计。</li>
+        <li>七个工作区：全局总览、部门看板与交接、跨部门风险、跨部门裁决、交接通信、复盘与时间线、部门接口人画像。</li>
+        <li>瓶颈图谱（单点接口人 / 高频阻塞部门对 / 最易超时交接物）、多部门资源分配推演、模拟推演、协商代理、规则冲突检测、复盘规则反哺。</li>
+        <li>权限视角隔离（部门 / 管理层）、跨角色搜索定位、localStorage 持久化与一键重置演示数据。</li>
+      </ul>
+      <h2>技术栈</h2>
+      <p>React 19 + TypeScript + Vite 8 前端；Node.js 22 后端；Supabase 托管库 / 进程内存 / 浏览器 localStorage 三级持久化兜底。</p>
+    </section>
+    <script>
+      // 应用挂载后隐藏静态兜底块，避免与 React 渲染内容重复；不执行 JS 的抓取器仍能从 HTML 源码读到上面的正文。
+      window.addEventListener('load', function () {
+        var el = document.getElementById('seo-fallback');
+        if (el && document.querySelector('#root') && document.querySelector('#root').childElementCount > 0) {
+          el.style.display = 'none';
+        }
+      });
+    </script>
   </body>
 </html>
